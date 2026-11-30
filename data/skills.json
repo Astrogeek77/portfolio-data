@@ -2,38 +2,38 @@
   "certifications": [
     {
       "name": "Oracle Database Developer",
-      "src": "/images/certificates/Oracle Database SQL Certified Associate.webp",
+      "src": "/images/Certificates/Oracle Database SQL Certified Associate.webp",
       "href": "https://catalog-education.oracle.com/ords/certview/sharebadge?id=94C6BD056597EEB477ACDC10EEB68DF42DB3B9EB7294C9D2A244F2B3F85563C7",
       "fallbackImg": "{{IMAGE_RESOURCE_BASE_URL}}/Certificates/Oracle%20Database%20SQL%20Certified%20Associate.webp"
     },
     {
       "name": "Web Developer Bootcamp",
-      "src": "/images/certificates/web-dev-certificate.webp",
+      "src": "/images/Certificates/web-dev-certificate.webp",
       "href": "https://drive.google.com/file/d/13EHO6s4GSMPmGeT0QzJJiqEQ6MtvfUOh/view?usp=sharing",
       "fallbackImg": "{{IMAGE_RESOURCE_BASE_URL}}/Certificates/web-dev-certificate.webp"
     },
     {
       "name": "Appreciation Certificate, T&P GNDEC",
-      "src": "/images/certificates/tnp-appreciation.webp",
+      "src": "/images/Certificates/tnp-appreciation.webp",
       "href": "https://drive.google.com/file/d/1YPJLcyBudNgqY0zguYGVhD18mAScN1Ez/view?usp=sharing",
       "fallbackImg": "{{IMAGE_RESOURCE_BASE_URL}}/Certificates/tnp-appreciation.webp"
     },
     {
       "name": "SDE Internship",
-      "src": "/images/certificates/internship-certificate.webp",
+      "src": "/images/Certificates/internship-certificate.webp",
       "href": "https://drive.google.com/file/d/1XG3EuGCECOmkdoDR16tiC75Os2Ky-sEh/view?usp=sharing",
       "fallbackImg": "{{IMAGE_RESOURCE_BASE_URL}}/Certificates/internship-certificate.webp"
     },
     {
       "name": "Flutter",
-      "src": "/images/certificates/flutter_certificate.webp",
+      "src": "/images/Certificates/flutter_certificate.webp",
       "href": "https://drive.google.com/file/d/1baSaUbCRMZu-gShuiDI1re3yXM05QBnB/view?usp=sharing",
       "fallbackImg": "{{IMAGE_RESOURCE_BASE_URL}}/Certificates/flutter_certificate.webp"
     },
     {
       "name": "CPP",
-      "src": "/images/certificates/cpp-certificate.webp",
-      "href": "https://drive.google.com/file/d/1iR1eKcGLPAUhk6NgovpgSxRJFmhKO6Rk/view?usp=sharing\"",
+      "src": "/images/Certificates/cpp-certificate.webp",
+      "href": "https://drive.google.com/file/d/1iR1eKcGLPAUhk6NgovpgSxRJFmhKO6Rk/view?usp=sharing",
       "fallbackImg": "{{IMAGE_RESOURCE_BASE_URL}}/Certificates/cpp-certificate.webp"
     }
   ],
@@ -48,6 +48,49 @@
       "name": "Blog Showcase Page",
       "href": "{{BLOG_SHOWCASE_PAGE_LINK}}",
       "text": "My Blogs"
+    }
+  ],
+  "skillDomains": [
+    {
+      "name": "Backend & Distributed Systems",
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "FastAPI",
+        "REST APIs",
+        "Apache Kafka",
+        "Microservices"
+      ]
+    },
+    {
+      "name": "Databases & Enterprise",
+      "skills": [
+        "PostgreSQL (pgVector)",
+        "Oracle SQL",
+        "PL/SQL",
+        "Oracle EBS R12",
+        "AutoSys"
+      ]
+    },
+    {
+      "name": "AI & Data Engineering",
+      "skills": [
+        "RAG Pipelines",
+        "Agentic AI Workflows",
+        "FastEmbed",
+        "Python"
+      ]
+    },
+    {
+      "name": "DevOps & Frontend",
+      "skills": [
+        "Docker",
+        "Ubuntu Linux",
+        "Git",
+        "React.js",
+        "Next.js",
+        "TailwindCSS"
+      ]
     }
   ]
 }
