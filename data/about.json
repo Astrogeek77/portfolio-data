@@ -1,100 +1,110 @@
 {
-  "currentRole": "Software Engineer at Cognizant Technology Solutions",
+  "currentRole": "Programmer Analyst / Software Developer at Cognizant Technology Solutions",
   "paragraphEndLine": "I am always open to discussing emerging technologies, brainstorming innovative project ideas, and exploring new opportunities with product-driven companies. Feel free to connect with me on LinkedIn or check out my GitHub to see what I'm up to!",
   "aboutSectionLinks": [
     {
-      "name": "LinkedIn Link",
-      "href": "{{LINKEDIN_LINK}}",
-      "text": "My LinkedIn"
-    },
-    {
       "name": "Github Link",
       "href": "{{GITHUB_LINK}}",
-      "text": "Github"
+      "text": "My Github"
     },
     {
-      "name": "My Linktree",
-      "href": "{{LINKTREE_SHOWCASE_PAGE_LINK}}",
-      "text": "My Linktree"
+      "name": "Codepen profile",
+      "href": "{{CODEPEN_LINK}}",
+      "text": "My Codepen"
+    },
+    {
+      "name": "hashnode blog",
+      "href": "{{BLOG_LINK}}",
+      "text": "My Blog"
     }
   ],
   "codingSkills": [
-    { "name": "Javascript - MERN", "percentage": 85 },
-    { "name": "Database - SQL, PL/SQL, No-SQL", "percentage": 85 },
-    { "name": "Java - Spring Boot", "percentage": 75 },
-    { "name": "Python - Flask", "percentage": 60 },
-    { "name": "Flutter", "percentage": 50 }
+    {
+      "name": "Javascript",
+      "percentage": 85
+    },
+    {
+      "name": "Java",
+      "percentage": 75
+    },
+    {
+      "name": "SQL-PL/SQL",
+      "percentage": 70
+    },
+    {
+      "name": "Dart",
+      "percentage": 60
+    },
+    {
+      "name": "Python",
+      "percentage": 65
+    }
   ],
   "professionalSkills": [
-    { "name": "Software Development (Web and Mobile)", "percentage": 75 },
-    { "name": "Computer Science Skills", "percentage": 70 },
-    { "name": "Problem Solving", "percentage": 65 },
-    { "name": "System Design", "percentage": 60 },
-    { "name": "Database Management", "percentage": 60 }
+    {
+      "name": "Web Development",
+      "percentage": 85
+    },
+    {
+      "name": "Mobile Development",
+      "percentage": 55
+    },
+    {
+      "name": "Core Skills",
+      "percentage": 80
+    },
+    {
+      "name": "Japanese",
+      "percentage": 30
+    },
+    {
+      "name": "French/Spanish",
+      "percentage": 30
+    }
   ],
   "techStack": [
-    "C / C++",
-    "CSS/SCSS",
-    "JavaScript",
-    "NodeJS",
-    "ReactJS / VueJS",
-    "Python",
-    "Flask",
     "Java",
     "Spring Boot",
-    "Docker / Kubernetes",
-    "Kafka / Redis",
-    "Autosys / Shell Scripting",
-    "Flutter / Dart",
-    "Oracle SQL / PL-SQL",
-    "Git / Github",
-    "Oracle APPS",
-    "Japanese / French / Spanish",
-    "Power BI",
-    "AI Tools"
+    "FastAPI",
+    "REST APIs",
+    "Apache Kafka",
+    "Microservices",
+    "PostgreSQL",
+    "pgVector",
+    "Oracle SQL",
+    "PL/SQL",
+    "Oracle EBS R12",
+    "AutoSys",
+    "RAG Pipelines",
+    "Agentic AI Workflows",
+    "FastEmbed",
+    "Python",
+    "Docker",
+    "Ubuntu Linux",
+    "Git",
+    "React.js",
+    "Next.js",
+    "TailwindCSS"
   ],
   "experience": [
     {
-      "id": 1,
-      "role": "Software Engineer",
-      "company": "Cognizant",
-      "duration": "2024 - Present",
-      "description": "Specializing in the development and automation of enterprise-grade applications within the Oracle EBS ecosystem. I leverage PL/SQL, Java, and Autosys to architect scalable solutions for complex business workflows.",
+      "id": "cognizant-programmer-analyst",
+      "role": "Programmer Analyst / Software Developer",
+      "company": "Cognizant Technology Solutions",
+      "description": "Deliver backend engineering, database development, and enterprise automation for production business workflows.",
       "highlights": [
-        "Engineered and deployed full-stack enterprise solutions, focusing on modularity and high-availability during accelerated technical delivery cycles.",
-        "Streamlined business processes by developing robust backend services and RESTful APIs utilizing Java and Spring Boot.",
-        "Optimized mission-critical database workflows and PL/SQL procedures, significantly improving data processing efficiency and system reliability.",
-        "Collaborated in an Agile environment to troubleshoot complex production issues and automate scheduled tasks using Autosys, reducing manual intervention."
+        "Build backend services and database solutions using Java, Spring Boot, SQL, and Oracle PL/SQL.",
+        "Engineered and automated Net Worth Report execution in Oracle E-Business Suite (EBS) R12 through the SLCCN Networth Wrapper Program.",
+        "Orchestrate and monitor batch pipelines with AutoSys CLI utilities, extracting JIL definitions and analyzing job start and completion timestamps."
       ],
-      "techStack": ["Oracle EBS", "PL/SQL", "Java", "Spring Boot", "Autosys", "Oracle SQL", "REST APIs"]
-    },
-    {
-      "id": 2,
-      "role": "Full Stack Developer & Tech Lead (Intern)",
-      "company": "TNP CELL, GNDEC",
-      "duration": "2021 - 2023",
-      "description": "Architected and spearheaded the technical transition of the Training & Placement Cell’s web infrastructure to a scalable microservices-based model.",
-      "highlights": [
-        "Optimized platform performance, achieving a 66% reduction in page load time through aggressive code refactoring and asset optimization.",
-        "Engineered a modular Microservices architecture using Docker to ensure high availability and seamless deployment of placement features.",
-        "Directed a cross-functional team of student developers, implementing Agile practices for weekly sprint planning and task delegation.",
-        "Designed and deployed responsive, mobile-first web layouts, improving accessibility for 2,000+ student users."
-      ],
-      "techStack": ["React.js", "Node.js", "MongoDB", "Express.js", "Docker", "Microservices", "Agile"]
-    },
-    {
-      "id": 3,
-      "role": "Lead Software Engineering Intern",
-      "company": "11mantras",
-      "duration": "2022",
-      "description": "Spearheaded the development of a high-performance, real-time communication suite, focusing on low-latency data streaming and enterprise-grade security.",
-      "highlights": [
-        "Architected a scalable video conferencing and instant messaging platform using WebRTC for P2P media streaming and Socket.io for real-time signaling.",
-        "Engineered a robust, stateless authentication framework using JWT (JSON Web Tokens), enhancing platform security and user session management.",
-        "Developed a centralized library of responsive UI components, reducing frontend development time for subsequent feature releases by 30%.",
-        "Optimized data transmission protocols to ensure seamless communication across low-bandwidth network environments."
-      ],
-      "techStack": ["React.js", "Node.js", "WebRTC", "Socket.io", "JWT", "Tailwind CSS"]
+      "techStack": [
+        "Java",
+        "Spring Boot",
+        "SQL",
+        "Oracle PL/SQL",
+        "Oracle EBS R12",
+        "AutoSys"
+      ]
     }
   ],
   "education": [
@@ -105,7 +115,7 @@
       "duration": "2019 - 2023",
       "description": "Focused on core Computer Science fundamentals, including DSA, DBMS, and Operating Systems, while maintaining active participation in competitive programming."
     },
-     {
+    {
       "id": 2,
       "degree": "High School",
       "institution": "BCM, Ludhiana",

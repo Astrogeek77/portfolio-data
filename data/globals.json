@@ -24,5 +24,56 @@
   "chennaiURL_LINK": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d497511.2310618278!2d79.87899362356004!3d13.047985945115846!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a5265ea4f7d3361%3A0x6e61a70b6863d433!2sChennai%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1774801169360!5m2!1sen!2sin",
   "hyderabadURL_LINK": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d487293.47787631763!2d78.07836763863261!3d17.412733229604598!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb99daeaebd2c7%3A0xae93b78392bafbc2!2sHyderabad%2C%20Telangana!5e0!3m2!1sen!2sin!4v1774808101492!5m2!1sen!2sin",
   "delhiURL_LINK": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d224346.32835516133!2d77.20898509999999!3d28.5273522!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cfd5b347eb62d%3A0x52c2b7494e204dce!2sNew%20Delhi%2C%20Delhi!5e0!3m2!1sen!2sin!4v1774791512008!5m2!1sen!2sin",
-  "noidaURL_LINK": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d224356.8592311431!2d77.23701029504285!3d28.52240403689412!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce5a43173357b%3A0x37ffce30c87cc03f!2sNoida%2C%20Uttar%20Pradesh!5e0!3m2!1sen!2sin!4v1774808217867!5m2!1sen!2sin"
+  "noidaURL_LINK": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d224356.8592311431!2d77.23701029504285!3d28.52240403689412!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce5a43173357b%3A0x37ffce30c87cc03f!2sNoida%2C%20Uttar%20Pradesh!5e0!3m2!1sen!2sin!4v1774808217867!5m2!1sen!2sin",
+  "IMAGE_RESOURCE_BASE_URL": "https://raw.githubusercontent.com/Astrogeek77/image-resource-folder/main",
+  "THEME_COLORS": {
+    "light": {
+      "mainColor": "#087a49",
+      "accentColor": "#087a49",
+      "accentForegroundColor": "#ffffff",
+      "primaryBackgroundColor": "#ffffff",
+      "secondaryBackgroundColor": "#f6f8fa",
+      "surfaceRaisedColor": "#eef2f5",
+      "primaryTextColor": "#17212b",
+      "secondaryTextColor": "#465466",
+      "borderColor": "#d5dce5",
+      "accentSoftColor": "#e4f5eb",
+      "focusRingColor": "#1d4ed8",
+      "successBackgroundColor": "#067647",
+      "infoBackgroundColor": "#175cd3",
+      "dangerBackgroundColor": "#b42318"
+    },
+    "dark": {
+      "mainColor": "#63e6a2",
+      "accentColor": "#63e6a2",
+      "accentForegroundColor": "#07130c",
+      "primaryBackgroundColor": "#171f2f",
+      "secondaryBackgroundColor": "#101522",
+      "surfaceRaisedColor": "#222d40",
+      "primaryTextColor": "#f4f7fb",
+      "secondaryTextColor": "#b8c2d0",
+      "borderColor": "#344157",
+      "accentSoftColor": "#183c2d",
+      "focusRingColor": "#b8d0ff",
+      "successBackgroundColor": "#63e6a2",
+      "infoBackgroundColor": "#8bb8ff",
+      "dangerBackgroundColor": "#ff9b91"
+    },
+    "highContrast": {
+      "mainColor": "#ffff00",
+      "accentColor": "#ffff00",
+      "accentForegroundColor": "#000000",
+      "primaryBackgroundColor": "#000000",
+      "secondaryBackgroundColor": "#000000",
+      "surfaceRaisedColor": "#111111",
+      "primaryTextColor": "#ffffff",
+      "secondaryTextColor": "#ffffff",
+      "borderColor": "#ffffff",
+      "accentSoftColor": "#242400",
+      "focusRingColor": "#ffff00",
+      "successBackgroundColor": "#9cff9c",
+      "infoBackgroundColor": "#9cc7ff",
+      "dangerBackgroundColor": "#ffaaa3"
+    }
+  }
 }

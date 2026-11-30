@@ -353,7 +353,7 @@
     "mermaid": "sequenceDiagram\n  actor Reader\n  participant UI as React.js\n  participant API as Flask API\n  participant Model as Pearson + KNN\n  participant Catalog as Book Catalog\n  Reader->>UI: Request recommendations\n  UI->>API: Send reader context\n  API->>Model: Find similar readers\n  Model->>Catalog: Select book candidates\n  Catalog-->>Model: Candidate books\n  Model-->>API: Ranked recommendations\n  API-->>UI: Return recommendations",
     "class": "box mern team",
     "src": "/images/apps/bookhub.webp",
-    "fallbackSrc": "https://raw.githubusercontent.com/Astrogeek77/image-resource-folder/main/github-portfolio-resources/apps/bookhub.webp",
+    "fallbackSrc": "{{IMAGE_RESOURCE_BASE_URL}}/github-portfolio-resources/apps/bookhub.webp",
     "href": "https://github.com/GNDEC-Minor-Project-KGJ",
     "tags": [
       "mern",
@@ -374,7 +374,7 @@
     "id": "portfolio-html-css-js",
     "name": "Portfolio HTML CSS JS",
     "src": "/images/apps/portfolio.webp",
-    "FallbackSrc": "https://raw.githubusercontent.com/Astrogeek77/image-resource-folder/main/github-portfolio-resources/apps/portfolio.webp",
+    "FallbackSrc": "{{IMAGE_RESOURCE_BASE_URL}}/github-portfolio-resources/apps/portfolio.webp",
     "class": "box css solo original live",
     "href": "https://icodergautam.netlify.app",
     "tags": [
@@ -395,8 +395,8 @@
     "id": "portfolio-website-legacy",
     "class": "box css solo original",
     "src": "/images/apps/portfolio-website.webp",
-    "FallbackSrc": "https://raw.githubusercontent.com/Astrogeek77/image-resource-folder/main/github-portfolio-resources/apps/portfolio-website.webp",
-    "href": "https://github.com/Astrogeek77/portfolio",
+    "FallbackSrc": "{{IMAGE_RESOURCE_BASE_URL}}/github-portfolio-resources/apps/portfolio-website.webp",
+    "href": "{{GITHUB_LINK}}/portfolio",
     "name": "Portfolio Website",
     "tags": [
       "css",
@@ -416,7 +416,7 @@
     "name": "TNP, GNDEC Website",
     "class": "box team mern",
     "src": "/images/apps/tnp-website.webp",
-    "FallbackSrc": "https://raw.githubusercontent.com/Astrogeek77/image-resource-folder/main/github-portfolio-resources/apps/tnp-website.webp",
+    "FallbackSrc": "{{IMAGE_RESOURCE_BASE_URL}}/github-portfolio-resources/apps/tnp-website.webp",
     "href": "https://tnpgndec.com",
     "tags": [
       "team",
@@ -441,8 +441,8 @@
     "name": "E-Cell, GNDEC Website",
     "class": "box team mern",
     "src": "/images/apps/e-cell-website.webp",
-    "FallbackSrc": "https://raw.githubusercontent.com/Astrogeek77/image-resource-folder/main/github-portfolio-resources/apps/e-cell-website.webp",
-    "href": "https://github.com/Astrogeek77/Entrepreneurship-Cell-official-Website-Codebase",
+    "FallbackSrc": "{{IMAGE_RESOURCE_BASE_URL}}/github-portfolio-resources/apps/e-cell-website.webp",
+    "href": "{{GITHUB_LINK}}/Entrepreneurship-Cell-official-Website-Codebase",
     "tags": [
       "team",
       "mern",
@@ -462,8 +462,8 @@
     "name": "DS-ALGO-CP Codebase",
     "class": "box code cpp",
     "src": "/images/code/dsalgo-cp.webp",
-    "FallbackSrc": "https://raw.githubusercontent.com/Astrogeek77/image-resource-folder/main/github-portfolio-resources/code/dsalgo-cp.webp",
-    "href": "https://github.com/Astrogeek77/DSALGO-and-CP",
+    "FallbackSrc": "{{IMAGE_RESOURCE_BASE_URL}}/github-portfolio-resources/code/dsalgo-cp.webp",
+    "href": "{{GITHUB_LINK}}/DSALGO-and-CP",
     "tags": [
       "code",
       "cpp",
@@ -489,8 +489,8 @@
   {
     "class": "box mern solo",
     "src": "/images/apps/Covid-tracker.webp",
-    "FallbackSrc": "https://raw.githubusercontent.com/Astrogeek77/image-resource-folder/main/github-portfolio-resources/apps/Covid-tracker.webp",
-    "href": "https://github.com/Astrogeek77/Covid-19_Tracker_2021",
+    "FallbackSrc": "{{IMAGE_RESOURCE_BASE_URL}}/github-portfolio-resources/apps/Covid-tracker.webp",
+    "href": "{{GITHUB_LINK}}/Covid-19_Tracker_2021",
     "name": "Covid-19 Realtime Tracker",
     "tags": [
       "mern",
@@ -513,8 +513,8 @@
   {
     "class": "box mern team",
     "src": "/images/apps/e-cell-website.webp",
-    "FallbackSrc": "https://raw.githubusercontent.com/Astrogeek77/image-resource-folder/main/github-portfolio-resources/apps/e-cell-website.webp",
-    "href": "https://github.com/Astrogeek77/proshop_mern_training_project",
+    "FallbackSrc": "{{IMAGE_RESOURCE_BASE_URL}}/github-portfolio-resources/apps/e-cell-website.webp",
+    "href": "{{GITHUB_LINK}}/proshop_mern_training_project",
     "name": "Proshop E-Commerce App",
     "tags": [
       "mern",
@@ -536,8 +536,8 @@
   {
     "class": "box mern solo",
     "src": "/images/apps/real-estate-app.webp",
-    "FallbackSrc": "https://raw.githubusercontent.com/Astrogeek77/image-resource-folder/main/github-portfolio-resources/apps/real-estate-app.webp",
-    "href": "https://github.com/Astrogeek77/Real_Estate_App",
+    "FallbackSrc": "{{IMAGE_RESOURCE_BASE_URL}}/github-portfolio-resources/apps/real-estate-app.webp",
+    "href": "{{GITHUB_LINK}}/Real_Estate_App",
     "name": "Real Estate pedia",
     "tags": [
       "mern",
@@ -560,7 +560,7 @@
   {
     "class": "box mern team",
     "src": "/images/apps/video-chat-app.webp",
-    "FallbackSrc": "https://raw.githubusercontent.com/Astrogeek77/image-resource-folder/main/github-portfolio-resources/apps/video-chat-app.webp",
+    "FallbackSrc": "{{IMAGE_RESOURCE_BASE_URL}}/github-portfolio-resources/apps/video-chat-app.webp",
     "href": "https://github.com/Mantra-internship/videochat-app",
     "name": "video-chat Conference App",
     "tags": [
@@ -584,8 +584,8 @@
   {
     "class": "box css original",
     "src": "/images/Originals/Resume_showcase.webp",
-    "FallbackSrc": "https://raw.githubusercontent.com/Astrogeek77/image-resource-folder/main/github-portfolio-resources/Originals/Resume_showcase.webp",
-    "href": "https://github.com/Astrogeek77/resume",
+    "FallbackSrc": "{{IMAGE_RESOURCE_BASE_URL}}/github-portfolio-resources/Originals/Resume_showcase.webp",
+    "href": "{{GITHUB_LINK}}/resume",
     "name": "Old Resume Showcase",
     "tags": [
       "css",
@@ -600,8 +600,8 @@
   {
     "class": "box fun solo",
     "src": "/images/apps/Meme_Generator.webp",
-    "FallbackSrc": "https://raw.githubusercontent.com/Astrogeek77/image-resource-folder/main/github-portfolio-resources/apps/Meme_Generator.webp",
-    "href": "https://github.com/Astrogeek77/Meme_Generator",
+    "FallbackSrc": "{{IMAGE_RESOURCE_BASE_URL}}/github-portfolio-resources/apps/Meme_Generator.webp",
+    "href": "{{GITHUB_LINK}}/Meme_Generator",
     "name": "Meme Generator",
     "tags": [
       "fun",
@@ -617,8 +617,8 @@
   {
     "class": "box original",
     "src": "/images/apps/video-chat-app.webp",
-    "FallbackSrc": "https://raw.githubusercontent.com/Astrogeek77/image-resource-folder/main/github-portfolio-resources/apps/video-chat-app.webp",
-    "href": "https://github.com/Astrogeek77/custom_web_components",
+    "FallbackSrc": "{{IMAGE_RESOURCE_BASE_URL}}/github-portfolio-resources/apps/video-chat-app.webp",
+    "href": "{{GITHUB_LINK}}/custom_web_components",
     "name": "Custom Web Components",
     "tags": [
       "original",
@@ -633,8 +633,8 @@
   {
     "class": "box original",
     "src": "/images/Originals/custom_react_hooks.webp",
-    "FallbackSrc": "https://raw.githubusercontent.com/Astrogeek77/image-resource-folder/main/github-portfolio-resources/Originals/custom_react_hooks.webp",
-    "href": "https://github.com/Astrogeek77/custom-react-hooks",
+    "FallbackSrc": "{{IMAGE_RESOURCE_BASE_URL}}/github-portfolio-resources/Originals/custom_react_hooks.webp",
+    "href": "{{GITHUB_LINK}}/custom-react-hooks",
     "name": "Custom React Hooks",
     "tags": [
       "original",
@@ -650,8 +650,8 @@
   {
     "class": "box original fun",
     "src": "/images/Originals/hacktoberfest_2021.webp",
-    "FallbackSrc": "https://raw.githubusercontent.com/Astrogeek77/image-resource-folder/main/github-portfolio-resources/Originals/hacktoberfest_2021.webp",
-    "href": "https://github.com/Astrogeek77/Hacktoberfest_2021",
+    "FallbackSrc": "{{IMAGE_RESOURCE_BASE_URL}}/github-portfolio-resources/Originals/hacktoberfest_2021.webp",
+    "href": "{{GITHUB_LINK}}/Hacktoberfest_2021",
     "name": "Hacktoberfest 2021",
     "tags": [
       "original",
@@ -669,8 +669,8 @@
   {
     "class": "box original cpp",
     "src": "/images/apps/video-chat-app.webp",
-    "FallbackSrc": "https://raw.githubusercontent.com/Astrogeek77/image-resource-folder/main/github-portfolio-resources/apps/video-chat-app.webp",
-    "href": "https://github.com/Astrogeek77/CPP_Projects",
+    "FallbackSrc": "{{IMAGE_RESOURCE_BASE_URL}}/github-portfolio-resources/apps/video-chat-app.webp",
+    "href": "{{GITHUB_LINK}}/CPP_Projects",
     "name": "CPP Projects",
     "tags": [
       "original",
@@ -688,8 +688,8 @@
   {
     "class": "box original cpp",
     "src": "/images/apps/video-chat-app.webp",
-    "FallbackSrc": "https://raw.githubusercontent.com/Astrogeek77/image-resource-folder/main/github-portfolio-resources/apps/video-chat-app.webp",
-    "href": "https://github.com/Astrogeek77/Chess_Problems",
+    "FallbackSrc": "{{IMAGE_RESOURCE_BASE_URL}}/github-portfolio-resources/apps/video-chat-app.webp",
+    "href": "{{GITHUB_LINK}}/Chess_Problems",
     "name": "Chess Problems",
     "tags": [
       "original",
@@ -706,8 +706,8 @@
   {
     "class": "box mern solo",
     "src": "/images/Originals/web_projects_2020.webp",
-    "FallbackSrc": "https://raw.githubusercontent.com/Astrogeek77/image-resource-folder/main/github-portfolio-resources/Originals/web_projects_2020.webp",
-    "href": "https://github.com/Astrogeek77/Notes_App",
+    "FallbackSrc": "{{IMAGE_RESOURCE_BASE_URL}}/github-portfolio-resources/Originals/web_projects_2020.webp",
+    "href": "{{GITHUB_LINK}}/Notes_App",
     "name": "Notes App (Typescript + react)",
     "tags": [
       "mern",
@@ -727,8 +727,8 @@
   {
     "class": "box mern solo",
     "src": "/images/Originals/web_projects_2020.webp",
-    "FallbackSrc": "https://raw.githubusercontent.com/Astrogeek77/image-resource-folder/main/github-portfolio-resources/Originals/web_projects_2020.webp",
-    "href": "https://github.com/Astrogeek77/Backend_Practice_Projects",
+    "FallbackSrc": "{{IMAGE_RESOURCE_BASE_URL}}/github-portfolio-resources/Originals/web_projects_2020.webp",
+    "href": "{{GITHUB_LINK}}/Backend_Practice_Projects",
     "name": "Backend Practice Projects",
     "tags": [
       "mern",
@@ -746,8 +746,8 @@
   {
     "class": "box original css fun",
     "src": "/images/Originals/web_projects_2020.webp",
-    "FallbackSrc": "https://raw.githubusercontent.com/Astrogeek77/image-resource-folder/main/github-portfolio-resources/Originals/web_projects_2020.webp",
-    "href": "https://github.com/Astrogeek77/Web_Projects_2020",
+    "FallbackSrc": "{{IMAGE_RESOURCE_BASE_URL}}/github-portfolio-resources/Originals/web_projects_2020.webp",
+    "href": "{{GITHUB_LINK}}/Web_Projects_2020",
     "name": "Web mini Projects 2020",
     "tags": [
       "original",
@@ -765,8 +765,8 @@
   {
     "class": "box original css fun",
     "src": "/images/Originals/web_dev_2021.webp",
-    "FallbackSrc": "https://raw.githubusercontent.com/Astrogeek77/image-resource-folder/main/github-portfolio-resources/Originals/web_dev_2021.webp",
-    "href": "https://github.com/Astrogeek77/Web_Dev_2021",
+    "FallbackSrc": "{{IMAGE_RESOURCE_BASE_URL}}/github-portfolio-resources/Originals/web_dev_2021.webp",
+    "href": "{{GITHUB_LINK}}/Web_Dev_2021",
     "name": "Web mini Projects 2021",
     "tags": [
       "original",
@@ -784,8 +784,8 @@
   {
     "class": "box fun solo",
     "src": "/images/Games/Rock_Paper_Scissors.webp",
-    "FallbackSrc": "https://raw.githubusercontent.com/Astrogeek77/image-resource-folder/main/github-portfolio-resources/Games/Rock_Paper_Scissors.webp",
-    "href": "https://github.com/Astrogeek77/Rock-Paper-Scissors-Game",
+    "FallbackSrc": "{{IMAGE_RESOURCE_BASE_URL}}/github-portfolio-resources/Games/Rock_Paper_Scissors.webp",
+    "href": "{{GITHUB_LINK}}/Rock-Paper-Scissors-Game",
     "name": "Rock Paper Scissors",
     "tags": [
       "fun",
@@ -801,8 +801,8 @@
   {
     "class": "box challenges original css",
     "src": "/images/Challenges/dcc-21.webp",
-    "FallbackSrc": "https://raw.githubusercontent.com/Astrogeek77/image-resource-folder/main/github-portfolio-resources/Challenges/dcc-21.webp",
-    "href": "https://github.com/Astrogeek77/Daily_Coding_Challenge_2021",
+    "FallbackSrc": "{{IMAGE_RESOURCE_BASE_URL}}/github-portfolio-resources/Challenges/dcc-21.webp",
+    "href": "{{GITHUB_LINK}}/Daily_Coding_Challenge_2021",
     "name": "Daily Coding Challenge 2021",
     "tags": [
       "challenges",
@@ -821,8 +821,8 @@
   {
     "class": "box live fun challenges original css",
     "src": "/images/live/wd-23.webp",
-    "FallbackSrc": "https://raw.githubusercontent.com/Astrogeek77/image-resource-folder/main/github-portfolio-resources/live/wd-23.webp",
-    "href": "https://github.com/Astrogeek77/Web_Dev_2023",
+    "FallbackSrc": "{{IMAGE_RESOURCE_BASE_URL}}/github-portfolio-resources/live/wd-23.webp",
+    "href": "{{GITHUB_LINK}}/Web_Dev_2023",
     "name": "Web Mini Projects 2023",
     "tags": [
       "live",
@@ -841,8 +841,8 @@
   {
     "class": "box live challenges css",
     "src": "/images/apps/video-chat-app.webp",
-    "FallbackSrc": "https://raw.githubusercontent.com/Astrogeek77/image-resource-folder/main/github-portfolio-resources/apps/video-chat-app.webp",
-    "href": "https://github.com/Astrogeek77/CSS_Battles_Codebase",
+    "FallbackSrc": "{{IMAGE_RESOURCE_BASE_URL}}/github-portfolio-resources/apps/video-chat-app.webp",
+    "href": "{{GITHUB_LINK}}/CSS_Battles_Codebase",
     "name": "CSS Battle Competitive Codebase",
     "tags": [
       "live",
@@ -860,8 +860,8 @@
   {
     "class": "box challenges",
     "src": "/images/apps/video-chat-app.webp",
-    "FallbackSrc": "https://raw.githubusercontent.com/Astrogeek77/image-resource-folder/main/github-portfolio-resources/apps/video-chat-app.webp",
-    "href": "https://github.com/Astrogeek77/30_Day_of_LC_Javascript",
+    "FallbackSrc": "{{IMAGE_RESOURCE_BASE_URL}}/github-portfolio-resources/apps/video-chat-app.webp",
+    "href": "{{GITHUB_LINK}}/30_Day_of_LC_Javascript",
     "name": "30 Day LC JS Challenge",
     "tags": [
       "challenges",
@@ -878,8 +878,8 @@
   {
     "class": "box practice python",
     "src": "/images/Challenges/100daysofpython.webp",
-    "FallbackSrc": "https://raw.githubusercontent.com/Astrogeek77/image-resource-folder/main/github-portfolio-resources/Challenges/100daysofpython.webp",
-    "href": "https://github.com/Astrogeek77/100DaysofPython",
+    "FallbackSrc": "{{IMAGE_RESOURCE_BASE_URL}}/github-portfolio-resources/Challenges/100daysofpython.webp",
+    "href": "{{GITHUB_LINK}}/100DaysofPython",
     "name": "100 Days of Python",
     "tags": [
       "practice",
@@ -894,8 +894,8 @@
   {
     "class": "box solo mern",
     "src": "/images/apps/video-chat-app.webp",
-    "FallbackSrc": "https://raw.githubusercontent.com/Astrogeek77/image-resource-folder/main/github-portfolio-resources/apps/video-chat-app.webp",
-    "href": "https://github.com/Astrogeek77/Todo-app-backend",
+    "FallbackSrc": "{{IMAGE_RESOURCE_BASE_URL}}/github-portfolio-resources/apps/video-chat-app.webp",
+    "href": "{{GITHUB_LINK}}/Todo-app-backend",
     "name": "Backend for todo app",
     "tags": [
       "solo",
@@ -912,8 +912,8 @@
   {
     "class": "box python",
     "src": "/images/apps/video-chat-app.webp",
-    "FallbackSrc": "https://raw.githubusercontent.com/Astrogeek77/image-resource-folder/main/github-portfolio-resources/apps/video-chat-app.webp",
-    "href": "https://github.com/Astrogeek77/flask-test-website",
+    "FallbackSrc": "{{IMAGE_RESOURCE_BASE_URL}}/github-portfolio-resources/apps/video-chat-app.webp",
+    "href": "{{GITHUB_LINK}}/flask-test-website",
     "name": "Flask Practice webapp",
     "tags": [
       "python",
@@ -929,8 +929,8 @@
   {
     "class": "box css",
     "src": "/images/apps/video-chat-app.webp",
-    "FallbackSrc": "https://raw.githubusercontent.com/Astrogeek77/image-resource-folder/main/github-portfolio-resources/apps/video-chat-app.webp",
-    "href": "https://github.com/Astrogeek77/CSS-Grid-Layout-Practice",
+    "FallbackSrc": "{{IMAGE_RESOURCE_BASE_URL}}/github-portfolio-resources/apps/video-chat-app.webp",
+    "href": "{{GITHUB_LINK}}/CSS-Grid-Layout-Practice",
     "name": "CSS Layout Practice",
     "tags": [
       "css",
@@ -948,8 +948,8 @@
   {
     "class": "box code live",
     "src": "/images/code/leetcode-gfg-solutions.webp",
-    "FallbackSrc": "https://raw.githubusercontent.com/Astrogeek77/image-resource-folder/main/github-portfolio-resources/code/leetcode-gfg-solutions.webp",
-    "href": "https://github.com/Astrogeek77/Leetcode_GFG_solutions",
+    "FallbackSrc": "{{IMAGE_RESOURCE_BASE_URL}}/github-portfolio-resources/code/leetcode-gfg-solutions.webp",
+    "href": "{{GITHUB_LINK}}/Leetcode_GFG_solutions",
     "name": "Leetcode-GFG-Solutions",
     "tags": [
       "code",
@@ -970,8 +970,8 @@
     "id": "hospital-management-system",
     "class": "box java solo",
     "src": "/images/apps/HMS.webp",
-    "FallbackSrc": "https://raw.githubusercontent.com/Astrogeek77/image-resource-folder/main/github-portfolio-resources/apps/HMS.webp",
-    "href": "https://github.com/Astrogeek77/Hospital_Management_System",
+    "FallbackSrc": "{{IMAGE_RESOURCE_BASE_URL}}/github-portfolio-resources/apps/HMS.webp",
+    "href": "{{GITHUB_LINK}}/Hospital_Management_System",
     "name": "Hospital Managment System Webapp (JSP + servlets)",
     "tags": [
       "java",
@@ -989,8 +989,8 @@
     "id": "java-practice-projects",
     "class": "box java live",
     "src": "/images/apps/video-chat-app.webp",
-    "FallbackSrc": "https://raw.githubusercontent.com/Astrogeek77/image-resource-folder/main/github-portfolio-resources/apps/video-chat-app.webp",
-    "href": "https://github.com/Astrogeek77/Java_web_dev_projects/",
+    "FallbackSrc": "{{IMAGE_RESOURCE_BASE_URL}}/github-portfolio-resources/apps/video-chat-app.webp",
+    "href": "{{GITHUB_LINK}}/Java_web_dev_projects/",
     "name": "Java Practice Projects",
     "tags": [
       "java",
@@ -1005,7 +1005,7 @@
   {
     "class": "box mern live team",
     "src": "/images/code/leetcode-gfg-solutions.webp",
-    "FallbackSrc": "https://raw.githubusercontent.com/Astrogeek77/image-resource-folder/main/github-portfolio-resources/code/leetcode-gfg-solutions.webp",
+    "FallbackSrc": "{{IMAGE_RESOURCE_BASE_URL}}/github-portfolio-resources/code/leetcode-gfg-solutions.webp",
     "href": "https://github.com/orgs/Aggarwal-Pavitra-Bandhan/repositories",
     "name": "Matrimonial CMS Webapp",
     "tags": [
@@ -1027,8 +1027,8 @@
   {
     "class": "box flutter solo",
     "src": "/images/apps/video-chat-app.webp",
-    "FallbackSrc": "https://raw.githubusercontent.com/Astrogeek77/image-resource-folder/main/github-portfolio-resources/apps/video-chat-app.webp",
-    "href": "https://github.com/Astrogeek77/Flutter_Projects",
+    "FallbackSrc": "{{IMAGE_RESOURCE_BASE_URL}}/github-portfolio-resources/apps/video-chat-app.webp",
+    "href": "{{GITHUB_LINK}}/Flutter_Projects",
     "name": "Flutter Practice Projects",
     "tags": [
       "flutter",
@@ -1047,8 +1047,8 @@
   {
     "class": "box mern solo",
     "src": "/images/apps/react_dashboard.webp",
-    "FallbackSrc": "https://raw.githubusercontent.com/Astrogeek77/image-resource-folder/main/github-portfolio-resources/apps/react_dashboard.webp",
-    "href": "https://github.com/Astrogeek77/React_Dashboard_with_nextauth",
+    "FallbackSrc": "{{IMAGE_RESOURCE_BASE_URL}}/github-portfolio-resources/apps/react_dashboard.webp",
+    "href": "{{GITHUB_LINK}}/React_Dashboard_with_nextauth",
     "name": "React Dashboard with NextAuth",
     "tags": [
       "mern",
@@ -1066,8 +1066,8 @@
   {
     "class": "box mern solo",
     "src": "/images/apps/next-auth-dashbaord-2.webp",
-    "FallbackSrc": "https://raw.githubusercontent.com/Astrogeek77/image-resource-folder/main/github-portfolio-resources/apps/next-auth-dashbaord-2.webp",
-    "href": "https://github.com/Astrogeek77/React_Dashboard_with_nextauth_2",
+    "FallbackSrc": "{{IMAGE_RESOURCE_BASE_URL}}/github-portfolio-resources/apps/next-auth-dashbaord-2.webp",
+    "href": "{{GITHUB_LINK}}/React_Dashboard_with_nextauth_2",
     "name": "React Dashboard with NextAuth 2",
     "tags": [
       "mern",
@@ -1085,8 +1085,8 @@
   {
     "class": "box mern solo",
     "src": "/images/apps/ecomm-app.webp",
-    "FallbackSrc": "https://raw.githubusercontent.com/Astrogeek77/image-resource-folder/main/github-portfolio-resources/apps/ecomm-app.webp",
-    "href": "https://github.com/Astrogeek77/Ecommerce_app_with_redux_toolkit",
+    "FallbackSrc": "{{IMAGE_RESOURCE_BASE_URL}}/github-portfolio-resources/apps/ecomm-app.webp",
+    "href": "{{GITHUB_LINK}}/Ecommerce_app_with_redux_toolkit",
     "name": "Ecommerce App with Redux Toolkit",
     "tags": [
       "mern",
@@ -1104,8 +1104,8 @@
   {
     "class": "box solo css",
     "src": "/images/apps/video-chat-app.webp",
-    "FallbackSrc": "https://raw.githubusercontent.com/Astrogeek77/image-resource-folder/main/github-portfolio-resources/apps/video-chat-app.webp",
-    "href": "https://github.com/Astrogeek77/Glassmorphism",
+    "FallbackSrc": "{{IMAGE_RESOURCE_BASE_URL}}/github-portfolio-resources/apps/video-chat-app.webp",
+    "href": "{{GITHUB_LINK}}/Glassmorphism",
     "name": "Glassmorphism",
     "tags": [
       "solo",
@@ -1121,8 +1121,8 @@
   {
     "class": "box solo",
     "src": "/images/apps/video-chat-app.webp",
-    "FallbackSrc": "https://raw.githubusercontent.com/Astrogeek77/image-resource-folder/main/github-portfolio-resources/apps/video-chat-app.webp",
-    "href": "https://github.com/Astrogeek77/file-Share-App",
+    "FallbackSrc": "{{IMAGE_RESOURCE_BASE_URL}}/github-portfolio-resources/apps/video-chat-app.webp",
+    "href": "{{GITHUB_LINK}}/file-Share-App",
     "name": "File Sharing App",
     "tags": [
       "solo",
@@ -1138,8 +1138,8 @@
   {
     "class": "box solo mern",
     "src": "/images/apps/video-chat-app.webp",
-    "FallbackSrc": "https://raw.githubusercontent.com/Astrogeek77/image-resource-folder/main/github-portfolio-resources/apps/video-chat-app.webp",
-    "href": "https://github.com/Astrogeek77/url_shortener_app",
+    "FallbackSrc": "{{IMAGE_RESOURCE_BASE_URL}}/github-portfolio-resources/apps/video-chat-app.webp",
+    "href": "{{GITHUB_LINK}}/url_shortener_app",
     "name": "URL Shortner",
     "tags": [
       "solo",
@@ -1156,8 +1156,8 @@
     "id": "spring-boot-quiz-backend",
     "class": "box solo spring java",
     "src": "/images/apps/video-chat-app.webp",
-    "FallbackSrc": "https://raw.githubusercontent.com/Astrogeek77/image-resource-folder/main/github-portfolio-resources/apps/video-chat-app.webp",
-    "href": "https://github.com/Astrogeek77/QuizAppBackendSpringBoot",
+    "FallbackSrc": "{{IMAGE_RESOURCE_BASE_URL}}/github-portfolio-resources/apps/video-chat-app.webp",
+    "href": "{{GITHUB_LINK}}/QuizAppBackendSpringBoot",
     "name": "Spring Boot Backend App",
     "tags": [
       "solo",
@@ -1177,8 +1177,8 @@
     "id": "spring-boot-auth-crud",
     "class": "box solo spring java",
     "src": "/images/apps/video-chat-app.webp",
-    "FallbackSrc": "https://raw.githubusercontent.com/Astrogeek77/image-resource-folder/main/github-portfolio-resources/apps/video-chat-app.webp",
-    "href": "https://github.com/Astrogeek77/SpringBootAuth",
+    "FallbackSrc": "{{IMAGE_RESOURCE_BASE_URL}}/github-portfolio-resources/apps/video-chat-app.webp",
+    "href": "{{GITHUB_LINK}}/SpringBootAuth",
     "name": "Spring Boot Auth App",
     "tags": [
       "solo",
@@ -1197,8 +1197,8 @@
   {
     "class": "box code javascript js",
     "src": "/images/apps/video-chat-app.webp",
-    "FallbackSrc": "https://raw.githubusercontent.com/Astrogeek77/image-resource-folder/main/github-portfolio-resources/apps/video-chat-app.webp",
-    "href": "https://github.com/Astrogeek77/Javascript_DSALGO",
+    "FallbackSrc": "{{IMAGE_RESOURCE_BASE_URL}}/github-portfolio-resources/apps/video-chat-app.webp",
+    "href": "{{GITHUB_LINK}}/Javascript_DSALGO",
     "name": "Javascript DSALGO",
     "tags": [
       "javascript",
@@ -1218,8 +1218,8 @@
   {
     "class": "box markdown",
     "src": "/images/apps/video-chat-app.webp",
-    "FallbackSrc": "https://raw.githubusercontent.com/Astrogeek77/image-resource-folder/main/github-portfolio-resources/apps/video-chat-app.webp",
-    "href": "https://github.com/Astrogeek77/Astrogeek77",
+    "FallbackSrc": "{{IMAGE_RESOURCE_BASE_URL}}/github-portfolio-resources/apps/video-chat-app.webp",
+    "href": "{{GITHUB_LINK}}/Astrogeek77",
     "name": "Github Readme",
     "tags": [
       "markdown",
@@ -1237,8 +1237,8 @@
   {
     "class": "box oracle ebs eps training cognizant",
     "src": "/images/apps/video-chat-app.webp",
-    "FallbackSrc": "https://raw.githubusercontent.com/Astrogeek77/image-resource-folder/main/github-portfolio-resources/apps/video-chat-app.webp",
-    "href": "https://github.com/Astrogeek77/Cognizant_Oracle_training",
+    "FallbackSrc": "{{IMAGE_RESOURCE_BASE_URL}}/github-portfolio-resources/apps/video-chat-app.webp",
+    "href": "{{GITHUB_LINK}}/Cognizant_Oracle_training",
     "name": "Oracle ERP EBS Training",
     "tags": [
       "box",
@@ -1257,8 +1257,8 @@
   {
     "class": "box oracle ebs eps training cognizant",
     "src": "/images/apps/video-chat-app.webp",
-    "FallbackSrc": "https://raw.githubusercontent.com/Astrogeek77/image-resource-folder/main/github-portfolio-resources/apps/video-chat-app.webp",
-    "href": "https://github.com/Astrogeek77/Oracle-Techno-Functional-Course",
+    "FallbackSrc": "{{IMAGE_RESOURCE_BASE_URL}}/github-portfolio-resources/apps/video-chat-app.webp",
+    "href": "{{GITHUB_LINK}}/Oracle-Techno-Functional-Course",
     "name": "Oracle Techno Functional Course",
     "tags": [
       "box",

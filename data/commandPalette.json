@@ -1,0 +1,104 @@
+{
+  "dialogLabel": "Portfolio command palette",
+  "searchPlaceholder": "Search projects, pages, and actions...",
+  "escapeShortcut": "ESC",
+  "emptyMessage": "No matching commands.",
+  "groupLabels": {
+    "navigation": "Navigation",
+    "featuredProjects": "Featured architecture",
+    "quickActions": "Quick actions",
+    "externalLinks": "External links"
+  },
+  "navigationCommands": [
+    {
+      "id": "projects",
+      "action": "navigate",
+      "target": "projects",
+      "label": "Go to Projects",
+      "shortcut": "G P",
+      "icon": "layers"
+    },
+    {
+      "id": "experience",
+      "action": "navigate",
+      "target": "experience",
+      "label": "Go to Experience",
+      "shortcut": "G E",
+      "icon": "briefcase"
+    },
+    {
+      "id": "skills",
+      "action": "navigate",
+      "target": "skills",
+      "label": "Go to Skills & Stack",
+      "shortcut": "G S",
+      "icon": "layers"
+    },
+    {
+      "id": "contact",
+      "action": "navigate",
+      "target": "contact",
+      "label": "Go to Contact",
+      "shortcut": "G C",
+      "icon": "mail"
+    }
+  ],
+  "featuredProjects": [
+    {
+      "id": "order-processing-saga",
+      "label": "View Order Processing Saga (Spring Boot + Kafka)",
+      "shortcut": "Details"
+    },
+    {
+      "id": "rag-pipeline",
+      "label": "View RAG Pipeline (FastAPI + pgVector)",
+      "shortcut": "Details"
+    },
+    {
+      "id": "pulserelay",
+      "label": "View PulseRelay",
+      "shortcut": "Details"
+    }
+  ],
+  "quickActions": [
+    {
+      "id": "resume",
+      "action": "resume",
+      "label": "Download Resume (PDF)",
+      "shortcut": "R",
+      "icon": "download"
+    },
+    {
+      "id": "email",
+      "action": "copyEmail",
+      "label": "Copy Email Address",
+      "shortcut": "C",
+      "icon": "copy"
+    },
+    {
+      "id": "theme",
+      "action": "toggleTheme",
+      "label": "Switch light / dark theme",
+      "shortcut": "T",
+      "icon": "moon"
+    }
+  ],
+  "externalLinks": [
+    {
+      "id": "github",
+      "label": "Open GitHub (@astrogeek77)",
+      "shortcut": "G H",
+      "href": "{{GITHUB_LINK}}",
+      "icon": "code"
+    },
+    {
+      "id": "linkedin",
+      "label": "Open LinkedIn",
+      "shortcut": "L",
+      "href": "{{LINKEDIN_LINK}}",
+      "icon": "external"
+    }
+  ],
+  "email": "{{PRIMARY_EMAIL}}",
+  "resumeHref": "{{RESUME_LINK}}"
+}

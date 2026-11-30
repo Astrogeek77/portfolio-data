@@ -133,5 +133,40 @@
       "href": "{{RESUME_SHOWCASE_PAGE_LINK}}",
       "text": "Resume Showcase"
     }
-  ]
+  ],
+  "navigationContent": {
+    "brandLabel": "Gautam Jain",
+    "brandMark": "GJ",
+    "brandAriaLabel": "Gautam Jain home",
+    "navigationAriaLabel": "Main navigation",
+    "labels": {
+      "Home Page": "Home",
+      "Projects Showcase": "Projects",
+      "Blog Showcase": "Blog",
+      "Resume Showcase": "Resume",
+      "Web Linktree": "Links"
+    },
+    "searchLabel": "Search",
+    "searchAriaLabel": "Open command palette",
+    "commandPaletteLabel": "Command palette",
+    "commandPaletteShortcut": "Ctrl K",
+    "contactLabel": "Let's talk",
+    "contactHref": "{{CONTACT_SECTION_LINK}}",
+    "openMenuLabel": "Open navigation menu",
+    "closeMenuLabel": "Close navigation menu",
+    "themeControlLabel": "Choose color theme",
+    "themeOptionsLabel": "Color theme options",
+    "lightThemeLabel": "Light",
+    "darkThemeLabel": "Dark",
+    "systemThemeLabel": "System",
+    "highContrastThemeLabel": "High contrast",
+    "pageTitles": {
+      "/": "Gautam Jain | Portfolio",
+      "/projects": "Gautam Jain | Projects",
+      "/resume": "Gautam Jain | Resume",
+      "/blogs": "Gautam Jain | Blogs",
+      "/linktree": "Gautam Jain | Linktree"
+    },
+    "homeHref": "{{HOME_PAGE_LINK}}"
+  }
 }

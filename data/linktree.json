@@ -1,50 +1,237 @@
 {
   "socialLinks": [
-    { "href": "{{GITHUB_LINK}}", "icon": "fab fa-github", "name": "Github" },
-    { "href": "{{LINKEDIN_LINK}}", "icon": "fab fa-linkedin", "name": "Linkedin" },
-    { "href": "{{INSTAGRAM_LINK}}", "icon": "fab fa-instagram", "name": "Instagram" },
-    { "href": "https://twitter.com/GautamJ49902907", "icon": "fab fa-twitter", "name": "Twitter" },
-    { "href": "{{DISCORD_LINK}}", "icon": "fab fa-discord", "name": "Discord" },
-    { "href": "https://www.facebook.com/profile.php?id=100011495626223", "icon": "fab fa-facebook", "name": "Facebook" },
-    { "href": "https://t.me/astrogeek77", "icon": "fab fa-telegram-plane", "name": "Telegram" },
-    { "href": "{{DUOLINGO_LINK}}", "icon": "fas fa-star", "name": "Duolingo" },
-    { "href": "https://anilist.co/user/Astrogeek77/", "icon": "fas fa-star", "name": "Anilist" }
+    {
+      "href": "{{GITHUB_LINK}}",
+      "icon": "fab fa-github",
+      "name": "Github"
+    },
+    {
+      "href": "{{LINKEDIN_LINK}}",
+      "icon": "fab fa-linkedin",
+      "name": "Linkedin"
+    },
+    {
+      "href": "{{INSTAGRAM_LINK}}",
+      "icon": "fab fa-instagram",
+      "name": "Instagram"
+    },
+    {
+      "href": "https://twitter.com/GautamJ49902907",
+      "icon": "fab fa-twitter",
+      "name": "Twitter"
+    },
+    {
+      "href": "{{DISCORD_LINK}}",
+      "icon": "fab fa-discord",
+      "name": "Discord"
+    },
+    {
+      "href": "https://www.facebook.com/profile.php?id=100011495626223",
+      "icon": "fab fa-facebook",
+      "name": "Facebook"
+    },
+    {
+      "href": "https://t.me/astrogeek77",
+      "icon": "fab fa-telegram-plane",
+      "name": "Telegram"
+    },
+    {
+      "href": "{{DUOLINGO_LINK}}",
+      "icon": "fas fa-star",
+      "name": "Duolingo"
+    },
+    {
+      "href": "https://anilist.co/user/Astrogeek77/",
+      "icon": "fas fa-star",
+      "name": "Anilist"
+    }
   ],
   "CompetetiveLinks": [
-    { "href": "{{LEETCODE_LINK}}", "icon": "fas fa-star", "name": "Leetcode" },
-    { "href": "{{GFG_LINK}}", "icon": "fas fa-star", "name": "GeeksforGeeks" },
-    { "href": "https://www.codingninjas.com/codestudio/profile/46e426b6-00f9-4e06-89b2-f0459df1b078", "icon": "fas fa-star", "name": "CodeStudio" },
-    { "href": "https://codeforces.com/profile/Mr_Robot_77", "icon": "fas fa-star", "name": "CodeForces" },
-    { "href": "{{CODECHEF_LINK}}", "icon": "fas fa-star", "name": "Codechef" },
-    { "href": "https://www.hackerrank.com/astrogeek77", "icon": "fas fa-star", "name": "Hackerrank" },
-    { "href": "https://cssbattle.dev/player/VHS7jL6uK6TE1W4C6e71f81Vda73", "icon": "fas fa-star", "name": "CSS Battle" }
+    {
+      "href": "{{LEETCODE_LINK}}",
+      "icon": "fas fa-star",
+      "name": "Leetcode"
+    },
+    {
+      "href": "{{GFG_LINK}}",
+      "icon": "fas fa-star",
+      "name": "GeeksforGeeks"
+    },
+    {
+      "href": "https://www.codingninjas.com/codestudio/profile/46e426b6-00f9-4e06-89b2-f0459df1b078",
+      "icon": "fas fa-star",
+      "name": "CodeStudio"
+    },
+    {
+      "href": "https://codeforces.com/profile/Mr_Robot_77",
+      "icon": "fas fa-star",
+      "name": "CodeForces"
+    },
+    {
+      "href": "{{CODECHEF_LINK}}",
+      "icon": "fas fa-star",
+      "name": "Codechef"
+    },
+    {
+      "href": "https://www.hackerrank.com/astrogeek77",
+      "icon": "fas fa-star",
+      "name": "Hackerrank"
+    },
+    {
+      "href": "https://cssbattle.dev/player/VHS7jL6uK6TE1W4C6e71f81Vda73",
+      "icon": "fas fa-star",
+      "name": "CSS Battle"
+    }
   ],
   "webPlatforms": [
-    { "href": "https://www.reczee.com/talenthub/astrogeek77", "icon": "fas fa-star", "name": "Raczee" },
-    { "href": "https://medium.com/@astrogeek77", "icon": "fas fa-star", "name": "Medium" },
-    { "href": "https://dev.to/astrogeek77", "icon": "fab fa-dev", "name": "Dev.to" },
-    { "href": "{{CODEPEN_LINK}}", "icon": "fab fa-codepen", "name": "Codepen" },
-    { "href": "{{BLOG_LINK}}", "icon": "fas fa-blog", "name": "My Blog" }
+    {
+      "href": "https://www.reczee.com/talenthub/astrogeek77",
+      "icon": "fas fa-star",
+      "name": "Raczee"
+    },
+    {
+      "href": "https://medium.com/@astrogeek77",
+      "icon": "fas fa-star",
+      "name": "Medium"
+    },
+    {
+      "href": "https://dev.to/astrogeek77",
+      "icon": "fab fa-dev",
+      "name": "Dev.to"
+    },
+    {
+      "href": "{{CODEPEN_LINK}}",
+      "icon": "fab fa-codepen",
+      "name": "Codepen"
+    },
+    {
+      "href": "{{BLOG_LINK}}",
+      "icon": "fas fa-blog",
+      "name": "My Blog"
+    }
   ],
   "websiteLinks": [
-    { "name": "Vanilla Portfolio", "href": "https://megautamjain.netlify.app", "icon": "fas fa-laptop-code" },
-    { "name": "My Old Portfolio", "href": "https://astrogeek77.github.io/portfolio/", "icon": "fas fa-laptop-code" },
-    { "name": "Projects Showcase", "href": "{{PROJECTS_SHOWCASE_PAGE_LINK}}", "icon": "fas fa-laptop-code" },
-    { "name": "Blogs Showcase", "href": "{{BLOG_SHOWCASE_PAGE_LINK}}", "icon": "fas fa-laptop-code" }
+    {
+      "name": "Vanilla Portfolio",
+      "href": "https://megautamjain.netlify.app",
+      "icon": "fas fa-laptop-code"
+    },
+    {
+      "name": "My Old Portfolio",
+      "href": "https://astrogeek77.github.io/portfolio/",
+      "icon": "fas fa-laptop-code"
+    },
+    {
+      "name": "Projects Showcase",
+      "href": "{{PROJECTS_SHOWCASE_PAGE_LINK}}",
+      "icon": "fas fa-laptop-code"
+    },
+    {
+      "name": "Blogs Showcase",
+      "href": "{{BLOG_SHOWCASE_PAGE_LINK}}",
+      "icon": "fas fa-laptop-code"
+    }
   ],
   "githubLinks": [
-    { "name": "Custom React hooks Library", "href": "https://github.com/Astrogeek77/custom-react-hooks", "icon": "fas fa-code" },
-    { "name": "DCC21", "href": "https://github.com/Astrogeek77/Daily_Coding_Challenge_2021", "icon": "fas fa-code" },
-    { "name": "WevDev 21", "href": "https://github.com/Astrogeek77/Web_Dev_2021", "icon": "fas fa-code" },
-    { "name": "WebDev 22-23", "href": "https://github.com/Astrogeek77/Web_Dev_2023", "icon": "fas fa-code" },
-    { "name": "DSALGO", "href": "https://github.com/Astrogeek77/DSALGO-and-CP", "icon": "fas fa-code" },
-    { "name": "Glassmorphism", "href": "https://github.com/Astrogeek77/Glassmorphism", "icon": "fas fa-code" },
-    { "name": "Leetcode-GFG Solutions", "href": "https://github.com/Astrogeek77/Leetcode_GFG_solutions", "icon": "fas fa-code" }
+    {
+      "name": "Custom React hooks Library",
+      "href": "{{GITHUB_LINK}}/custom-react-hooks",
+      "icon": "fas fa-code"
+    },
+    {
+      "name": "DCC21",
+      "href": "{{GITHUB_LINK}}/Daily_Coding_Challenge_2021",
+      "icon": "fas fa-code"
+    },
+    {
+      "name": "WevDev 21",
+      "href": "{{GITHUB_LINK}}/Web_Dev_2021",
+      "icon": "fas fa-code"
+    },
+    {
+      "name": "WebDev 22-23",
+      "href": "{{GITHUB_LINK}}/Web_Dev_2023",
+      "icon": "fas fa-code"
+    },
+    {
+      "name": "DSALGO",
+      "href": "{{GITHUB_LINK}}/DSALGO-and-CP",
+      "icon": "fas fa-code"
+    },
+    {
+      "name": "Glassmorphism",
+      "href": "{{GITHUB_LINK}}/Glassmorphism",
+      "icon": "fas fa-code"
+    },
+    {
+      "name": "Leetcode-GFG Solutions",
+      "href": "{{GITHUB_LINK}}/Leetcode_GFG_solutions",
+      "icon": "fas fa-code"
+    }
   ],
   "otherLinks": [
-    { "name": "Mail Me", "href": "{{PRIMARY_MAIL_LINK}}", "icon": "fas fa-envelope" },
-    { "name": "Secondary Mail", "href": "{{SECONDARY_MAIL_LINK}}", "icon": "fas fa-envelope" },
-    { "name": "My Resume", "href": "{{RESUME_LINK}}", "icon": "fas fa-file" },
-    { "name": "My Team", "href": "https://github.com/Virtual-Sages", "icon": "fas fa-people-group" }
-  ]
+    {
+      "name": "Mail Me",
+      "href": "{{PRIMARY_MAIL_LINK}}",
+      "icon": "fas fa-envelope"
+    },
+    {
+      "name": "Secondary Mail",
+      "href": "{{SECONDARY_MAIL_LINK}}",
+      "icon": "fas fa-envelope"
+    },
+    {
+      "name": "My Resume",
+      "href": "{{RESUME_LINK}}",
+      "icon": "fas fa-file"
+    },
+    {
+      "name": "My Team",
+      "href": "https://github.com/Virtual-Sages",
+      "icon": "fas fa-people-group"
+    }
+  ],
+  "ui": {
+    "eyebrowPrefix": "LINK DIRECTORY /",
+    "destinationLabel": "DESTINATIONS",
+    "titleBefore": "Find me",
+    "titleHighlight": "around the web.",
+    "intro": "Profiles, writing, projects, and ways to get in touch.",
+    "searchPlaceholder": "Search links...",
+    "searchLabel": "Search links",
+    "resultSuffix": "links",
+    "emptyMessage": "No links match that search.",
+    "groups": [
+      {
+        "key": "socialLinks",
+        "title": "Social profiles",
+        "description": "Find me on social platforms."
+      },
+      {
+        "key": "CompetetiveLinks",
+        "title": "Coding profiles",
+        "description": "Problem-solving and competitive programming."
+      },
+      {
+        "key": "webPlatforms",
+        "title": "Writing & developer platforms",
+        "description": "Articles, notes, and developer communities."
+      },
+      {
+        "key": "websiteLinks",
+        "title": "Websites",
+        "description": "Portfolio and project collections."
+      },
+      {
+        "key": "githubLinks",
+        "title": "Open source",
+        "description": "Repositories and engineering experiments."
+      },
+      {
+        "key": "otherLinks",
+        "title": "Contact & documents",
+        "description": "Direct ways to connect."
+      }
+    ]
+  }
 }

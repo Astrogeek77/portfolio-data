@@ -1,0 +1,9 @@
+{
+  "eyebrow": "404 / PAGE NOT FOUND",
+  "heading": "This page wandered off the map.",
+  "description": "The address may have changed, or the page may no longer be here.",
+  "homeAction": "Back to home",
+  "projectsAction": "Explore projects",
+  "homeHref": "{{HOME_PAGE_LINK}}",
+  "projectsHref": "{{PROJECTS_SHOWCASE_PAGE_LINK}}"
+}
