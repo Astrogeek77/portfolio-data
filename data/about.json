@@ -1,6 +1,6 @@
 {
-  "currentRole": "Programmer Analyst / Software Developer at Cognizant Technology Solutions",
-  "paragraphEndLine": "I am always open to discussing emerging technologies, brainstorming innovative project ideas, and exploring new opportunities with product-driven companies. Feel free to connect with me on LinkedIn or check out my GitHub to see what I'm up to!",
+  "currentRole": "Software Engineer at Cognizant Technology Solutions",
+  "paragraphEndLine": "I independently pursue Java development and system design alongside my professional work. I enjoy exploring engineering trade-offs, building backend applications and connecting with engineers who care about reliable software.",
   "aboutSectionLinks": [
     {
       "name": "Github Link",
@@ -65,44 +65,39 @@
   "techStack": [
     "Java",
     "Spring Boot",
-    "FastAPI",
     "REST APIs",
     "Apache Kafka",
-    "Microservices",
     "PostgreSQL",
-    "pgVector",
+    "Docker",
     "Oracle SQL",
     "PL/SQL",
     "Oracle EBS R12",
+    "Linux",
+    "Shell Scripting",
     "AutoSys",
-    "RAG Pipelines",
-    "Agentic AI Workflows",
-    "FastEmbed",
-    "Python",
-    "Docker",
-    "Ubuntu Linux",
     "Git",
     "React.js",
-    "Next.js",
-    "TailwindCSS"
+    "Python",
+    "FastAPI",
+    "pgVector"
   ],
   "experience": [
     {
       "id": "cognizant-programmer-analyst",
-      "role": "Programmer Analyst / Software Developer",
+      "role": "Software Engineer",
       "company": "Cognizant Technology Solutions",
-      "description": "Deliver backend engineering, database development, and enterprise automation for production business workflows.",
+      "description": "Enterprise application engineering, database development and Linux-based automation supporting business workflows.",
       "highlights": [
-        "Build backend services and database solutions using Java, Spring Boot, SQL, and Oracle PL/SQL.",
-        "Engineered and automated Net Worth Report execution in Oracle E-Business Suite (EBS) R12 through the SLCCN Networth Wrapper Program.",
-        "Orchestrate and monitor batch pipelines with AutoSys CLI utilities, extracting JIL definitions and analyzing job start and completion timestamps."
+        "Work with Oracle E-Business Suite (EBS), SQL and PL/SQL to support enterprise applications and reporting.",
+        "Automate reporting and operational workflows using Linux and shell scripting.",
+        "Monitor and troubleshoot scheduled batch jobs using AutoSys."
       ],
       "techStack": [
-        "Java",
-        "Spring Boot",
-        "SQL",
-        "Oracle PL/SQL",
         "Oracle EBS R12",
+        "Oracle SQL",
+        "PL/SQL",
+        "Linux",
+        "Shell Scripting",
         "AutoSys"
       ]
     }

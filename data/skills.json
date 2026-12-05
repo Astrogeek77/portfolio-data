@@ -52,44 +52,48 @@
   ],
   "skillDomains": [
     {
-      "name": "Backend & Distributed Systems",
+      "name": "Professional experience — Enterprise & Automation",
       "skills": [
-        "Java",
-        "Spring Boot",
-        "FastAPI",
-        "REST APIs",
-        "Apache Kafka",
-        "Microservices"
-      ]
-    },
-    {
-      "name": "Databases & Enterprise",
-      "skills": [
-        "PostgreSQL (pgVector)",
+        "Oracle EBS R12",
         "Oracle SQL",
         "PL/SQL",
-        "Oracle EBS R12",
+        "Linux",
+        "Shell Scripting",
         "AutoSys"
       ]
     },
     {
-      "name": "AI & Data Engineering",
+      "name": "Independent development — Java Backend",
       "skills": [
-        "RAG Pipelines",
-        "Agentic AI Workflows",
-        "FastEmbed",
-        "Python"
+        "Java",
+        "Spring Boot",
+        "REST APIs",
+        "PostgreSQL",
+        "Apache Kafka",
+        "Docker",
+        "Git"
       ]
     },
     {
-      "name": "DevOps & Frontend",
+      "name": "Independent development — Web & AI",
       "skills": [
-        "Docker",
-        "Ubuntu Linux",
-        "Git",
         "React.js",
         "Next.js",
-        "TailwindCSS"
+        "Python",
+        "FastAPI",
+        "pgVector",
+        "FastEmbed"
+      ]
+    },
+    {
+      "name": "Engineering interests",
+      "skills": [
+        "System Design",
+        "Distributed Systems",
+        "Microservices",
+        "Event-Driven Architecture",
+        "Concurrency",
+        "Application Reliability"
       ]
     }
   ]

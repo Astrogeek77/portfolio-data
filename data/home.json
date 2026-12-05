@@ -1,11 +1,10 @@
 {
   "textStringsArray": [
-    "PA at Cognizant",
-    "Software Engineer",
-    "MERN / MEAN / Java Developer",
-    "Open for Product-based roles",
-    "Astronomy Lover",
-    "Tech Enthusiast"
+    "Software Engineer at Cognizant",
+    "Java & Spring Boot Projects",
+    "Database Engineering & Automation",
+    "Exploring System Design",
+    "Astronomy Enthusiast"
   ],
   "profileImageSrc": "/images/cover-photos/gautam-16.png",
   "profileImageFallbackUrl": "{{IMAGE_RESOURCE_BASE_URL}}/github-portfolio-resources/cover-photos/gautam-6.webp",
@@ -31,11 +30,11 @@
       "text": "My Resume"
     }
   ],
-  "homeparagraph": "<b>Programmer Analyst</b> at <strong>Cognizant</strong>, <b style=\"text-transform: none;\"> B.Tech in CSE</b>. I am currently working with technologies <strong> like Oracle Apps, Oracle SQL, Oracle PL/SQL, Java, Spring Boot, Kafka, Docker </strong> etc. I am looking for opportunities to further polish my skills and participate in <strong style=\"text-transform: none;\"> tech podcasts, project ideas, and business discussions.</strong>",
-  "heroEyebrow": "Programmer Analyst · Cognizant",
-  "headlineBefore": "Building thoughtful",
+  "homeparagraph": "<strong>Software Engineer at Cognizant</strong> with professional experience in Oracle enterprise applications, databases and Linux-based automation. Alongside my work, I build Java and Spring Boot projects and explore backend engineering, distributed systems and software architecture.",
+  "heroEyebrow": "Software Engineer · Cognizant",
+  "headlineBefore": "Building reliable",
   "headlineHighlight": "software",
-  "headlineAfter": "that solves real problems.",
+  "headlineAfter": "and exploring scalable systems.",
   "profileName": "Gautam Jain",
   "profileImageAlt": "Portrait of Gautam Jain",
   "socialLabel": "Find me on",
